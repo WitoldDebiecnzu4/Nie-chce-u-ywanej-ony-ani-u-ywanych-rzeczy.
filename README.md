@@ -1,0 +1,1 @@
+# Nie-chce-u-ywanej-ony-ani-u-ywanych-rzeczy.
